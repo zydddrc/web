@@ -1,0 +1,168 @@
+body {
+    background-color: #1E1E1E;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: #121212;
+    padding: 25px;
+    color: #FFD700;
+}
+
+header img.logo {
+    width: 100px;
+    height: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 15px 0;
+}
+
+nav a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s;
+}
+
+nav a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #FFD700;
+    transition: width 0.3s;
+    margin-top: 3px;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/*  Home  */
+.Homepage {
+    background-color: #F5F5F5;
+    color: #121212;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 30px auto;
+    border-radius: 12px;
+    width: 90%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/*  Episode  */
+.episodes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.episode-card {
+    background-color: #F5F5F5;
+    color: #121212;
+    border-radius: 40px;
+    padding: 25px;
+    width: 280px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.episode-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.episode-card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #000;
+    color: #FFD700;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.episode-card a:hover {
+    background-color: #FFD700;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+/*  Contact */
+.contact-section {
+    background-color: #F5F5F5;
+    color: #121212;
+    width: 90%;
+    margin: 40px auto;
+    padding: 40px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.contact-section label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #000;
+    color: #FFD700;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #FFD700;
+    color: #000;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/*  Footer  */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #121212;
+    color: #FFD700;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
